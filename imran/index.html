@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Imran Hussain · Owner of Imu Labs</title>
+<meta name="description" content="Imran Hussain is the owner of Imu Labs in Dhaka, Bangladesh. He builds Keeply and FluxNet, creates AI UGC product ads, and runs small channels with care.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230b4356'/%3E%3Ccircle cx='32' cy='18' r='7' fill='%23f2a81d'/%3E%3Crect x='25' y='30' width='14' height='24' rx='7' fill='%23f7f3ec'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;600;700;800&family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#f7f3ec; --ink:#10262e; --muted:#5b6f76;
+    --petrol:#0b4356; --petrol-soft:#e3edef; --amber:#f2a81d;
+    --card:#ffffff; --line:#e6ded0; --radius:24px;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:"Space Grotesk",system-ui,sans-serif;
+    background:var(--paper); color:var(--ink); line-height:1.6;
+    background-image:radial-gradient(#ddd3c0 1px,transparent 1px);
+    background-size:26px 26px;
+  }
+  .wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+  header{padding:28px 0}
+  .nav{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+  .brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink)}
+  .mark{width:42px;height:42px;border-radius:12px;background:var(--petrol);position:relative;flex:none}
+  .mark::before{content:"";position:absolute;left:50%;top:8px;width:9px;height:9px;border-radius:50%;background:var(--amber);transform:translateX(-50%)}
+  .mark::after{content:"";position:absolute;left:50%;bottom:7px;width:11px;height:16px;border-radius:6px;background:var(--paper);transform:translateX(-50%)}
+  .brand-name{font-family:"Orbitron",sans-serif;font-weight:800;letter-spacing:.14em;font-size:1.02rem}
+  .brand-name span{color:var(--amber)}
+  .nav-links{display:flex;gap:26px;flex-wrap:wrap}
+  .nav-links a{color:var(--muted);text-decoration:none;font-size:.95rem;font-weight:500}
+  .nav-links a:hover{color:var(--petrol)}
+
+  .hero{padding:64px 0 52px;text-align:center}
+  .avatar{
+    width:118px;height:118px;border-radius:50%;object-fit:cover;
+    border:4px solid #fff;box-shadow:0 16px 36px rgba(16,38,46,.16);
+    background:var(--petrol-soft);margin-bottom:26px;
+  }
+  .eyebrow{
+    display:inline-block;font-family:"Orbitron",sans-serif;font-size:.7rem;font-weight:600;
+    letter-spacing:.3em;color:var(--petrol);background:var(--petrol-soft);
+    padding:8px 16px 8px 19px;border-radius:999px;margin-bottom:24px;
+  }
+  h1{font-family:"Orbitron",sans-serif;font-weight:800;font-size:clamp(2rem,6vw,3.6rem);line-height:1.18;letter-spacing:.02em}
+  h1 .dot{color:var(--amber)}
+  .role{font-family:"Orbitron",sans-serif;font-size:.86rem;font-weight:600;letter-spacing:.24em;color:var(--petrol);margin-top:18px}
+  .hero p{max-width:590px;margin:20px auto 0;color:var(--muted);font-size:1.1rem}
+  .cta{margin-top:34px;display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+  .btn{display:inline-flex;align-items:center;gap:9px;text-decoration:none;font-weight:600;font-size:.98rem;padding:14px 26px;border-radius:999px;transition:transform .18s ease,box-shadow .18s ease}
+  .btn:hover{transform:translateY(-2px)}
+  .btn-primary{background:var(--petrol);color:#fff;box-shadow:0 10px 24px rgba(11,67,86,.22)}
+  .btn-ghost{background:transparent;color:var(--petrol);border:1.5px solid var(--petrol)}
+
+  section{padding:38px 0}
+  .section-head{display:flex;align-items:baseline;gap:16px;margin-bottom:26px}
+  .section-head h2{font-family:"Orbitron",sans-serif;font-size:1.18rem;font-weight:700;letter-spacing:.16em}
+  .section-head .rule{flex:1;height:1px;background:var(--line)}
+  .section-head .count{font-family:"Orbitron",sans-serif;color:var(--amber);font-weight:700;font-size:.9rem}
+
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+  .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:32px 30px;display:flex;flex-direction:column;transition:transform .2s ease,box-shadow .2s ease}
+  .card:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(16,38,46,.09)}
+  .card-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:20px}
+  .icon{width:54px;height:54px;border-radius:16px;display:grid;place-items:center;color:#fff}
+  .icon svg{width:26px;height:26px}
+  .icon-petrol{background:var(--petrol)} .icon-olive{background:#2c3312} .icon-amber{background:var(--amber)}
+  .tag{font-family:"Orbitron",sans-serif;font-size:.66rem;font-weight:600;letter-spacing:.2em;color:var(--muted);border:1px solid var(--line);padding:6px 12px;border-radius:999px}
+  .card h3{font-family:"Orbitron",sans-serif;font-size:1.28rem;font-weight:700;letter-spacing:.05em}
+  .card .sub{color:var(--amber);font-weight:600;font-size:.95rem;margin:4px 0 12px}
+  .card p{color:var(--muted);flex:1}
+  .card .go{margin-top:22px;color:var(--petrol);font-weight:600;text-decoration:none}
+  .card .go:hover{text-decoration:underline}
+
+  .chips{display:flex;flex-wrap:wrap;gap:10px}
+  .chip{font-family:"Orbitron",sans-serif;font-size:.72rem;font-weight:600;letter-spacing:.14em;color:var(--petrol);background:var(--petrol-soft);padding:9px 15px;border-radius:999px}
+
+  .about{text-align:center;padding:54px 0 66px}
+  .about h2{font-family:"Orbitron",sans-serif;font-size:clamp(1.35rem,3.4vw,1.95rem);font-weight:700;letter-spacing:.04em;line-height:1.4}
+  .about p{max-width:620px;margin:18px auto 0;color:var(--muted);font-size:1.05rem}
+
+  footer{border-top:1px solid var(--line);padding:30px 0 40px}
+  .foot{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+  .foot small{color:var(--muted)}
+  .foot-links{display:flex;gap:24px;flex-wrap:wrap}
+  .foot-links a{color:var(--muted);text-decoration:none;font-size:.95rem;font-weight:500}
+  .foot-links a:hover{color:var(--petrol)}
+
+  @media (max-width:760px){
+    .grid2,.grid3{grid-template-columns:1fr}
+    .hero{padding:44px 0 38px}
+    .nav-links{gap:16px}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#">
+      <span class="mark" aria-hidden="true"></span>
+      <span class="brand-name">IMRAN<span>·</span>HUSSAIN</span>
+    </a>
+    <nav class="nav-links">
+      <a href="#work">Work</a>
+      <a href="#creator">Creator</a>
+      <a href="#about">About</a>
+      <a href="https://imu-labs.github.io/">Imu Labs</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap hero">
+    <img class="avatar" src="https://avatars.githubusercontent.com/u/300927243?v=4" alt="Imran Hussain">
+    <div><span class="eyebrow">DHAKA · BANGLADESH</span></div>
+    <h1>Imran Hussain<span class="dot">.</span></h1>
+    <p class="role">OWNER OF IMU LABS</p>
+    <p>I build small, clean tools for everyday life, create AI product ads for brands, and grow channels one honest video at a time.</p>
+    <div class="cta">
+      <a class="btn btn-primary" href="#work">See my work</a>
+      <a class="btn btn-ghost" href="https://www.fiverr.com/imranhussain428">Work with me</a>
+    </div>
+  </div>
+
+  <section id="work">
+    <div class="wrap">
+      <div class="section-head"><h2>APPS I BUILD</h2><span class="rule"></span><span class="count">02</span></div>
+      <div class="grid2">
+        <article class="card">
+          <div class="card-top">
+            <span class="icon icon-petrol" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2h12v20l-2-1.5L14 22l-2-1.5L10 22l-2-1.5L6 22z"/><path d="M9 7h6M9 11h6"/></svg></span>
+            <span class="tag">ANDROID</span>
+          </div>
+          <h3>KEEPLY</h3>
+          <p class="sub">Receipts, warranties and documents, kept safe</p>
+          <p>Take a photo of a receipt and Keeply reads the price, dates and warranty for you. Your records stay backed up to your own Google Drive.</p>
+          <a class="go" href="https://imranahmed612.github.io/keeply-site/">Visit Keeply</a>
+        </article>
+        <article class="card">
+          <div class="card-top">
+            <span class="icon icon-olive" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L4.5 13.5H11L9.5 22 19 10h-6.5z"/></svg></span>
+            <span class="tag">WINDOWS</span>
+          </div>
+          <h3>FLUXNET</h3>
+          <p class="sub">Fast downloads, without the fuss</p>
+          <p>A calm download manager for Windows. Save videos and files from the web in the quality you want, set up quietly in the background.</p>
+          <a class="go" href="https://github.com/imranahmed612/fluxnet-app">View FluxNet</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="creator">
+    <div class="wrap">
+      <div class="section-head"><h2>CREATOR WORK</h2><span class="rule"></span><span class="count">04</span></div>
+      <div class="grid2">
+        <article class="card">
+          <div class="card-top">
+            <span class="icon icon-amber" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H4z"/><path d="M10 8.5l5 2.5-5 2.5z"/></svg></span>
+            <span class="tag">FIVERR</span>
+          </div>
+          <h3>AI UGC ADS</h3>
+          <p class="sub">Product ads that feel like a real person</p>
+          <p>I make short AI UGC product ads for gadgets, kitchen tools and beauty brands, with a clear hook and a reason to buy.</p>
+          <a class="go" href="https://www.fiverr.com/imranhussain428">Hire me on Fiverr</a>
+        </article>
+        <article class="card">
+          <div class="card-top">
+            <span class="icon icon-petrol" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M10 8.5l6 3.5-6 3.5z"/></svg></span>
+            <span class="tag">YOUTUBE</span>
+          </div>
+          <h3>CHANNELS</h3>
+          <p class="sub">Three small channels, growing daily</p>
+          <p>Valorant moments on DZ Frags, simple tech tips for a USA audience, and unsolved history stories told with real images.</p>
+          <a class="go" href="https://www.youtube.com/@DZFrags">DZ Frags</a>
+          <a class="go" href="https://www.youtube.com/@TechTipsDailyUSA">Tech Tips Daily</a>
+          <a class="go" href="https://www.youtube.com/@InsideTheUnsolvedVault">The Unsolved Vault</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="section-head"><h2>TOOLS I USE</h2><span class="rule"></span><span class="count">08</span></div>
+      <div class="chips">
+        <span class="chip">REACT</span>
+        <span class="chip">TYPESCRIPT</span>
+        <span class="chip">TAURI</span>
+        <span class="chip">RUST</span>
+        <span class="chip">CAPACITOR</span>
+        <span class="chip">KOTLIN</span>
+        <span class="chip">CHROME EXTENSIONS</span>
+        <span class="chip">AI VIDEO</span>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap about" id="about">
+    <h2>Small tools<span style="color:var(--amber)">.</span> Made with care<span style="color:var(--amber)">.</span></h2>
+    <p>I am Imran, a computer science student in Dhaka and the owner of Imu Labs. My rule is simple. The user should do as little work as possible, and the product should quietly do the rest.</p>
+    <div class="cta">
+      <a class="btn btn-primary" href="https://imu-labs.github.io/">Visit Imu Labs</a>
+      <a class="btn btn-ghost" href="https://github.com/imranahmed612">GitHub</a>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <small>© 2026 Imran Hussain · Owner of Imu Labs</small>
+    <nav class="foot-links">
+      <a href="https://imu-labs.github.io/">Imu Labs</a>
+      <a href="https://www.facebook.com/imulabs">Facebook</a>
+      <a href="https://github.com/imranahmed612">GitHub</a>
+      <a href="https://www.fiverr.com/imranhussain428">Fiverr</a>
+    </nav>
+  </div>
+</footer>
+
+</body>
+</html>
