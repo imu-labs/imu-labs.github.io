@@ -179,11 +179,11 @@
             <li>Private backup to your own Drive</li>
           </ul>
           <div class="app-actions">
-            <a class="btn btn-primary" href="https://github.com/imranahmed612/keeply-site/releases/download/v1.1.1/Keeply-release.apk">
+            <a class="btn btn-primary" href="https://github.com/imranahmed612/keeply-site/releases/latest/download/Keeply-release.apk">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0l-4.5-4.5M12 15l4.5-4.5M4 20h16"/></svg>
               Download Keeply
             </a>
-            <span class="version">v1.1.1</span>
+            <span class="version" id="keeply-version">v1.2.0</span>
             <a class="learn" href="https://imranahmed612.github.io/keeply-site/">Learn more</a>
           </div>
         </article>
@@ -262,5 +262,5 @@
   </div>
 </footer>
 
-</body>
+<script>fetch("https://imranahmed612.github.io/keeply-site/version.json").then(function(r){return r.json();}).then(function(d){if(d&&d.versionName){document.getElementById("keeply-version").textContent="v"+d.versionName;}}).catch(function(){});</script> </body>
 </html>
