@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Imu Labs · Small tools, made with care</title>
-<meta name="description" content="Imu Labs builds small, clean apps that do the hard work quietly. Meet Keeply and FluxNet.">
+<meta name="description" content="Imu Labs builds small, clean apps that do the hard work quietly. Meet Keeply, SpendLens and FluxNet.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230b4356'/%3E%3Ccircle cx='32' cy='18' r='7' fill='%23f2a81d'/%3E%3Crect x='25' y='30' width='14' height='24' rx='7' fill='%23f7f3ec'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -86,7 +86,7 @@
   .app-icon{width:56px;height:56px;border-radius:16px;display:grid;place-items:center;color:#fff}
   .app-icon svg{width:27px;height:27px}
   .icon-keeply{background:var(--petrol)}
-  .icon-fluxnet{background:#2c3312}
+  .icon-spendlens{background:#7a4a00}  .icon-fluxnet{background:#2c3312}
   .tag{
     font-family:"Orbitron",sans-serif;font-size:.68rem;font-weight:600;letter-spacing:.2em;
     color:var(--muted);border:1px solid var(--line);padding:6px 12px;border-radius:999px;
@@ -159,7 +159,7 @@
       <div class="section-head">
         <h2>THE APPS</h2>
         <span class="rule"></span>
-        <span class="count">02</span>
+        <span class="count">03</span>
       </div>
 
       <div class="apps">
@@ -188,7 +188,7 @@
           </div>
         </article>
 
-        <article class="app">
+        <article class="app"><div class="app-top"><span class="app-icon icon-spendlens" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M16.5 16.5L21 21"/><path d="M8 13.5l2-2 1.7 1.4L14 9.5"/></svg></span><span class="tag">ANDROID</span></div><h3>SPENDLENS</h3><p class="role">Expenses and habits, clearly in view</p><p>Track expenses and habits in Bangla or English. Scan a receipt, review the details before saving, and keep a monthly budget with bill reminders.</p><ul><li>Receipt scanning with review before saving</li><li>Monthly budget and bill reminders</li><li>Habit insights that show their basis</li><li>Optional backup to your own Google Drive</li><li>Free with no ads and no tracking</li></ul><div class="app-actions"><a class="btn btn-primary" href="https://github.com/imranahmed612/spendlens-site/releases/latest/download/SpendLens-release.apk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0l-4.5-4.5M12 15l4.5-4.5M4 20h16"/></svg>Download SpendLens</a><span class="version" id="spendlens-version">v1.0.0</span><a class="learn" href="https://imranahmed612.github.io/spendlens-site/">Learn more</a></div></article><article class="app">
           <div class="app-top">
             <span class="app-icon icon-fluxnet" aria-hidden="true">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L4.5 13.5H11L9.5 22 19 10h-6.5z"/></svg>
@@ -262,5 +262,5 @@
   </div>
 </footer>
 
-<script>fetch("https://imranahmed612.github.io/keeply-site/version.json").then(function(r){return r.json();}).then(function(d){if(d&&d.versionName){document.getElementById("keeply-version").textContent="v"+d.versionName;}}).catch(function(){});</script> </body>
+<script>fetch("https://imranahmed612.github.io/keeply-site/version.json").then(function(r){return r.json();}).then(function(d){if(d&&d.versionName){document.getElementById("keeply-version").textContent="v"+d.versionName;}}).catch(function(){});fetch("https://imranahmed612.github.io/spendlens-site/version.json").then(function(r){return r.json();}).then(function(d){var v=d&&(d.versionName||d.version);if(v){document.getElementById("spendlens-version").textContent="v"+v;}}).catch(function(){});</script> </body>
 </html>
