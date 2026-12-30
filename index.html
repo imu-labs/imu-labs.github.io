@@ -124,7 +124,7 @@
     .nav-links{gap:18px}
     .hero{padding:48px 0 40px}
   }
-/* Mobile view: fixed 20px side padding, no edge touching text, no horizontal overflow */ html{overflow-x:hidden} img,svg{max-width:100%} h1,h2,h3,p,li,a,span{overflow-wrap:break-word} @media (max-width:760px){.wrap{padding-left:20px;padding-right:20px}body{overflow-x:hidden}header{padding:20px 0}.nav{flex-wrap:wrap;gap:14px 16px}.brand-name{font-size:.95rem}.nav-links{gap:16px;flex-wrap:wrap}.nav-links a{font-size:.9rem;padding:6px 0}.hero{padding:44px 20px 40px}.eyebrow{letter-spacing:.24em;padding:8px 14px 8px 17px;max-width:100%}h1{font-size:clamp(1.9rem,9vw,2.6rem)}.hero p{font-size:1.02rem}.hero .cta{flex-direction:column;align-items:stretch}.btn{justify-content:center;min-height:50px;text-align:center}section{padding:32px 0}.section-head{gap:12px;flex-wrap:wrap}.section-head h2{font-size:1.05rem;letter-spacing:.12em}.apps,.principles{grid-template-columns:1fr;gap:16px}.app{padding:26px 22px}.app-top{gap:12px;flex-wrap:wrap}.app-actions{flex-direction:column;align-items:stretch;gap:12px}.app-actions .btn{width:100%}.app-actions .version,.app-actions .learn{text-align:center;padding:4px 0}.principle{padding:24px 22px}.about{padding:44px 20px 56px}footer{padding:26px 0 36px}.foot{flex-direction:column;align-items:flex-start;gap:14px}.foot-links{gap:10px 20px;flex-wrap:wrap}.foot-links a{padding:6px 0}} </style>
+/* Mobile view: fixed 20px side padding, no edge touching text, no horizontal overflow */ html{overflow-x:hidden} img,svg{max-width:100%} h1,h2,h3,p,li,a,span{overflow-wrap:break-word} @media (max-width:760px){.wrap{padding-left:20px;padding-right:20px}body{overflow-x:hidden}header{padding:20px 0}.nav{flex-wrap:wrap;gap:14px 16px}.brand-name{font-size:.95rem}.nav-links{gap:16px;flex-wrap:wrap}.nav-links a{font-size:.9rem;padding:6px 0}.hero{padding:44px 20px 40px}.eyebrow{letter-spacing:.24em;padding:8px 14px 8px 17px;max-width:100%}h1{font-size:clamp(1.9rem,9vw,2.6rem)}.hero p{font-size:1.02rem}.hero .cta{flex-direction:column;align-items:stretch}.btn{justify-content:center;min-height:50px;text-align:center}section{padding:32px 0}.section-head{gap:12px;flex-wrap:wrap}.section-head h2{font-size:1.05rem;letter-spacing:.12em}.apps,.principles{grid-template-columns:1fr;gap:16px}.app{padding:26px 22px}.app-top{gap:12px;flex-wrap:wrap}.app-actions{flex-direction:column;align-items:stretch;gap:12px}.app-actions .btn{width:100%}.app-actions .version,.app-actions .learn{text-align:center;padding:4px 0}.principle{padding:24px 22px}.about{padding:44px 20px 56px}footer{padding:26px 0 36px}.foot{flex-direction:column;align-items:flex-start;gap:14px}.foot-links{gap:10px 20px;flex-wrap:wrap}.foot-links a{padding:6px 0}} .app-logo{width:56px;height:56px;border-radius:16px;object-fit:cover;display:block;flex:none;background:#fff} </style>
 </head>
 <body>
 
@@ -165,9 +165,7 @@
       <div class="apps">
         <article class="app">
           <div class="app-top">
-            <span class="app-icon icon-keeply" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2h12v20l-2-1.5L14 22l-2-1.5L10 22l-2-1.5L6 22z"/><path d="M9 7h6M9 11h6"/></svg>
-            </span>
+            <img class="app-logo" src="keeply-branding-logo-512.png" alt="Keeply logo" width="56" height="56">
             <span class="tag">ANDROID</span>
           </div>
           <h3>KEEPLY</h3>
@@ -188,11 +186,9 @@
           </div>
         </article>
 
-        <article class="app"><div class="app-top"><span class="app-icon icon-spendlens" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M16.5 16.5L21 21"/><path d="M8 13.5l2-2 1.7 1.4L14 9.5"/></svg></span><span class="tag">ANDROID</span></div><h3>SPENDLENS</h3><p class="role">Expenses and habits, clearly in view</p><p>Track expenses and habits in Bangla or English. Scan a receipt, review the details before saving, and keep a monthly budget with bill reminders.</p><ul><li>Receipt scanning with review before saving</li><li>Monthly budget and bill reminders</li><li>Habit insights that show their basis</li><li>Optional backup to your own Google Drive</li><li>Free with no ads and no tracking</li></ul><div class="app-actions"><a class="btn btn-primary" href="https://github.com/imranahmed612/spendlens-site/releases/latest/download/SpendLens-release.apk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0l-4.5-4.5M12 15l4.5-4.5M4 20h16"/></svg>Download SpendLens</a><span class="version" id="spendlens-version">v1.0.0</span><a class="learn" href="https://imranahmed612.github.io/spendlens-site/">Learn more</a></div></article><article class="app">
+        <article class="app"><div class="app-top"><img class="app-logo" src="spendlens-logo.png" alt="SpendLens logo" width="56" height="56"><span class="tag">ANDROID</span></div><h3>SPENDLENS</h3><p class="role">Expenses and habits, clearly in view</p><p>Track expenses and habits in Bangla or English. Scan a receipt, review the details before saving, and keep a monthly budget with bill reminders.</p><ul><li>Receipt scanning with review before saving</li><li>Monthly budget and bill reminders</li><li>Habit insights that show their basis</li><li>Optional backup to your own Google Drive</li><li>Free with no ads and no tracking</li></ul><div class="app-actions"><a class="btn btn-primary" href="https://github.com/imranahmed612/spendlens-site/releases/latest/download/SpendLens-release.apk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0l-4.5-4.5M12 15l4.5-4.5M4 20h16"/></svg>Download SpendLens</a><span class="version" id="spendlens-version">v1.0.0</span><a class="learn" href="https://imranahmed612.github.io/spendlens-site/">Learn more</a></div></article><article class="app">
           <div class="app-top">
-            <span class="app-icon icon-fluxnet" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L4.5 13.5H11L9.5 22 19 10h-6.5z"/></svg>
-            </span>
+            <img class="app-logo" src="https://raw.githubusercontent.com/imranahmed612/fluxnet-app/main/src-tauri/icons/icon.png" alt="FluxNet logo" width="56" height="56">
             <span class="tag">WINDOWS</span>
           </div>
           <h3>FLUXNET</h3>
@@ -209,7 +205,7 @@
               Download FluxNet
             </a>
             <span class="version">v0.2.0</span>
-            <a class="learn" href="https://github.com/imranahmed612/fluxnet-app">View on GitHub</a></div></article><article class="app"><div class="app-top"><span class="app-icon" style="background:#F6E3C5;color:#9A5B12" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10 9.5v5l4.5-2.5z"/></svg></span><span class="tag">COMING SOON</span></div><h3>DokanReel</h3><p class="role">Sales reels for Facebook shops</p><p>Turn product photos into Bangla sales reels on your own phone, with voice, captions and music. No server and no subscription.</p><div class="app-actions"><span class="btn btn-ghost" aria-disabled="true" style="opacity:.55;pointer-events:none;justify-content:center">Coming soon</span>
+            <a class="learn" href="https://github.com/imranahmed612/fluxnet-app">View on GitHub</a></div></article><article class="app"><div class="app-top"><img class="app-logo" src="dokanreel-logo.png" alt="DokanReel logo" width="56" height="56"><span class="tag">COMING SOON</span></div><h3>DokanReel</h3><p class="role">Sales reels for Facebook shops</p><p>Turn product photos into Bangla sales reels on your own phone, with voice, captions and music. No server and no subscription.</p><div class="app-actions"><span class="btn btn-ghost" aria-disabled="true" style="opacity:.55;pointer-events:none;justify-content:center">Coming soon</span>
           </div>
         </article>
       </div>
